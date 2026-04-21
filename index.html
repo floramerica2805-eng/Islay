@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Islay Interactiva</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🌎 Provincia de Islay</h1>
+    <p>Explora datos ocultos y desafía tu conocimiento</p>
+    <button onclick="modoOscuro()">🌙 Modo oscuro</button>
+</header>
+
+<section>
+    <h2>🧠 Datos Curiosos Avanzados</h2>
+    <p id="dato">Descubre algo impresionante...</p>
+    <button onclick="mostrarDato()">Mostrar dato</button>
+</section>
+
+<section>
+    <h2>🎮 Quiz Desafío</h2>
+    <div id="barra">
+        <div id="progreso"></div>
+    </div>
+
+    <div id="quiz-container">
+        <p id="pregunta"></p>
+        <div id="respuestas"></div>
+        <p id="mensaje"></p>
+        <button onclick="siguientePregunta()">Siguiente</button>
+        <div id="resultado"></div>
+    </div>
+</section>
+
+<audio id="correcto" src="https://www.soundjay.com/buttons/sounds/button-4.mp3"></audio>
+<audio id="incorrecto" src="https://www.soundjay.com/buttons/sounds/button-10.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
